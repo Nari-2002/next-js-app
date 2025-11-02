@@ -10,7 +10,18 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        <header>
+          <h1>head</h1>
+          <hr></hr>
+        </header>
+        {children}
+        <hr></hr>
+        <footer>
+          <h1>footer</h1>
+          <hr />
+        </footer>
+      </body>
     </html>
   )
 }
