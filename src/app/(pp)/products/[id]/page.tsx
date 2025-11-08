@@ -1,9 +1,19 @@
-// app/products/[id]/page.tsx
-export default async function Product({
-  params,
-}: {
-  params: Promise<{ id: string }>;
-}) {
+import { Metadata } from "next";
+
+type props={
+  params:Promise<{id:string}>
+}
+
+export const generateMetadata = async ({params}:props):Promise<Metadata> => {
+  const { id } = await params; 
+  return {
+    title:`product ${id}`
+    }
+}
+
+    
+
+export default async function Product({params}:props) {
   const { id } = await params; 
   const res = await fetch(`https://fakestoreapi.com/products/${id}`);
   const product = await res.json();
