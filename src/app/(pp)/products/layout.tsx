@@ -9,7 +9,7 @@ export default function ProductsLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en">
+   
       <body>
         <header>
           <h1>head</h1>
@@ -22,6 +22,6 @@ export default function ProductsLayout({
           <hr />
         </footer>
       </body>
-    </html>
+    
   )
 }

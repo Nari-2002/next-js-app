@@ -1,3 +1,5 @@
+// @ts-ignore: Ignore missing type declarations for side-effect import of CSS
+import './styles.css'
 export const metadata = {
   title: {
     default: 'Next.js',
